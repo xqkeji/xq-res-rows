@@ -1,0 +1,51 @@
+{
+    "name": "xqkeji/xq-res-rows",
+    "description": "多行选择控件xq-rows的前端js、css资源包：一条隐藏域装下整张表，页面上是只读小表格加弹窗编辑，UI基于Bootstrap5，不依赖Jquery库文件和Vue、React等框架技术的PHP的Composer包。",
+    "type": "library",
+    "license": "AGPL-3.0-only",
+    "autoload": {
+        "psr-4": {
+            "xqkeji\\composer\\xq-rows\\": ""
+        }
+    },
+    "authors": [
+        {
+            "name": "xqkeji.cn"
+        }
+    ],
+    "extra": {
+        "post-package-install":[
+            {
+                "cmd":["xqkeji\\composer\\Asset","copyDirs"],
+                "param":[{
+                    "vendor/xqkeji/xq-res-rows/src/":"www/asset/xq-rows/"
+                }]
+            }
+        ],
+        "post-package-update":[
+            {
+                "cmd":["xqkeji\\composer\\Asset","rmDirs"],
+                "param":[{
+                    "www/asset/xq-rows/":"www/asset/xq-rows/"
+                }]
+            },
+            {
+                "cmd":["xqkeji\\composer\\Asset","copyDirs"],
+                "param":[{
+                    "vendor/xqkeji/xq-res-rows/src/":"www/asset/xq-rows/"
+                }]
+            }
+        ],
+        "post-package-uninstall":[
+            {
+                "cmd":["xqkeji\\composer\\Asset","rmDirs"],
+                "param":[{
+                    "www/asset/xq-rows/":"www/asset/xq-rows/"
+                }]
+            }
+        ]
+    },
+    "require": {
+        "xqkeji/composer":"^1.0"
+    }
+}
