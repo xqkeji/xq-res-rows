@@ -1,6 +1,6 @@
 {
     "name": "xqkeji/xq-res-rows",
-    "description": "多行选择控件xq-rows的前端js、css资源包：一条隐藏域装下整张表，页面上是只读小表格加弹窗编辑，UI基于Bootstrap5，不依赖Jquery库文件和Vue、React等框架技术的PHP的Composer包。",
+    "description": "多行选择控件xq-rows的前端js资源包：一条隐藏域装下整张表，页面上是只读小表格加弹窗编辑，UI基于Bootstrap5，不依赖Jquery库文件和Vue、React等框架技术的PHP的Composer包。",
     "type": "library",
     "license": "AGPL-3.0-only",
     "autoload": {

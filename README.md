@@ -73,3 +73,4 @@ www/asset/xq-rows/js/xq-rows.min.js  →  /asset/xq-rows/js/xq-rows.min.js
 `src/js/` 下的文件与 npm 包 [`xq-rows`](https://www.npmjs.com/package/xq-rows) 的 `dist/js/` 产物逐字节一致。需要 TS 类型或打包器 `import` 时用 npm 包（导出 `bindRows`）；本包只服务无打包器的服务端渲染页面。
 
 升级：在 `xq-rows` 仓库跑 `npm run build`，用新的 `dist/js/xq-rows.js`、`xq-rows.min.js` 覆盖本包 `src/js/` 同名文件（版本 banner 由 `xq-banner` 写在每个文件首部）。
+这一步已由 `xq-rows` 仓库的 `.githooks/pre-push` 在推 `v*` 标签时自动完成（只推 commit、不打标签），所以正常发版不需要手工拷贝。
