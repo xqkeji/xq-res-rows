@@ -1,5 +1,5 @@
 /*!
- * xq-rows v0.1.1 (https://xqkeji.cn/)
+ * xq-rows v0.2.0 (https://xqkeji.cn/)
  * Author xqkeji.cn
  * LICENSE AGPL-3.0-only OR LicenseRef-xqkeji-commercial
  * Copyright 2026 xqkeji.cn
